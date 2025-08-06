@@ -1,0 +1,18 @@
+.pg-warning-icon {
+  position: absolute;
+  right: 5px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="orange"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></svg>');
+  background-size: contain;
+  cursor: pointer;
+  z-index: 9999;
+}
+
+.pg-input-wrapper {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}

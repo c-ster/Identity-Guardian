@@ -8,4 +8,5 @@ esbuild.build({
   target: ['chrome90'],
   sourcemap: 'inline',
   logLevel: 'info',
+  loader: { '.css': 'text' },
 }).catch(() => process.exit(1));
