@@ -1,0 +1,25 @@
+{
+  "name": "privacy-guardian",
+  "version": "1.0.0",
+  "description": "A Chrome extension to detect PII in LLM prompts.",
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "build": "esbuild src/content/content.js --bundle --outfile=dist/content.js --allow-overwrite"
+  },
+  "keywords": [
+    "PII",
+    "privacy",
+    "chrome-extension"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "^0.20.0",
+    "jest": "^30.0.5"
+  },
+  "dependencies": {
+    "wink-eng-lite-web-model": "^1.0.0",
+    "wink-nlp": "^1.14.0"
+  }
+}
