@@ -16,3 +16,30 @@
   display: inline-block;
   width: 100%;
 }
+
+.pg-tooltip {
+  position: absolute;
+  right: 25px; /* Position next to the icon */
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 8px;
+  z-index: 10000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.pg-redact-button {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 0.9em;
+}
+
+.pg-redact-button:hover {
+  background-color: #cc0000;
+}
